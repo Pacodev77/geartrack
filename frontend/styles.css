@@ -1,0 +1,181 @@
+body {
+    font-family: system-ui, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header, main {
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+    background-color: #f0f2f5;
+    font-weight: 600;
+}
+
+/*Fomulario de registro de equipos*/
+#equipment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+ 
+#equipment-form label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#equipment-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#equipment-form button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#equipment-form button:hover {
+    background-color: #1d4ed8;
+}
+
+.registro {
+    text-align: center;
+}
+
+#autor {
+    font-style: italic;
+    color: #666;
+    font-size: 14px;
+}
+/* Fin Fomulario de registro de equipos*/
+
+/*Registro de empleados*/
+#employee-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#employee-form label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#employee-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#employee-form button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#employee-form button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Fin registro de empleados*/
+
+/*Registro de prestamo*/
+#loan-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#loan-form select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+#loan-form label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#loan-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#loan-form button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#loan-form button:hover {
+    background-color: #1d4ed8;
+}
+
+/*Fin Registro de prestamo*/
+
+/*Footer*/
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #666;
+    border-top: 1px solid #ddd;
+}
+
+/* Botón Devolver en la tabla de préstamos */
+#loan-list button {
+    background-color: #16a34a; /* Verde acción para distinguir de los formularios */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#loan-list button:hover {
+    background-color: #15803d;
+}

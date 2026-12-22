@@ -1,0 +1,133 @@
+<!--Armamos nuestro frontend-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GearTrack — Control de Equipos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="bo-bing.png">
+</head>
+<body>
+    <header>
+        <h1 class="registro">GearTrack — Control de Equipos</h1>
+        <p class="registro" id="autor">by Paco Ruiz</p>
+    </header>
+
+    <main>
+        <!--Registro de equipos-->
+        <section>
+            <h2 class="registro">Registro de Equipos</h2>
+            <form id="equipment-form">
+                <label for="name">Nombre del Equipo</label>
+                <input type="text" id="name" name="name" required>
+                <label for="category">Categoría</label>
+                <input type="text" id="category" name="category" required>
+                <label for="serial_number">Número de Serie</label>
+                <input type="text" id="serial_number" name="serial_number" required>
+                <button type="submit">Guardar Equipo</button>
+            </form>
+            <p class="registro" id="form-message"></p>
+        </section>
+        <!--Fin Registro de equipos-->
+
+        <!--Registro de Empleados-->
+        <section>
+            <h2 class="registro">Registro de Empleados</h2>
+            <form id="employee-form">
+                <label for="emp-name">Nombre del Empleado</label>
+                <input type="text" name="" id="emp-name" required>
+                <label for="emp-email">Email</label>
+                <input type="email" id="emp-email" required>
+                <label for="emp-department">Departamento</label>
+                <input type="text" id="emp-department" required>
+                <button type="submit">Guardar Empleado</button>
+            </form>
+            <p class="registro" id="employee-message"></p>
+        </section>
+        <!--Fin Registro de Empleados-->
+
+        <!--Lista de Empleados-->
+        <section>
+            <h2>Lista de Empleados</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Departamento</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="employee-list"></tbody>
+            </table>
+        </section>
+        <!--Fin Lista de Empleados-->
+
+        <!--Registro de préstamo-->
+        <section>
+            <h2 class="registro">Registro de Préstamo</h2>
+            <form id="loan-form">
+                <label for="loan-equipment">Equipo</label>
+                <select name="" id="loan-equipment" required></select>
+                <label for="loan-employee">Empleado</label>
+                <select name="" id="loan-employee" required></select>
+                <label for="loan-user-id">ID de administrador</label>
+                <input type="number" id="loan-user-id" value="1" required>
+                <label for="loan-expected-date">Fecha Estimada de Devolución</label>
+                <input type="date" id="loan-expected-date" required>
+                <button type="submit">Registrar préstamo</button>
+            </form>
+            <p class="registro" id="loan-message"></p>
+        </section>
+        <!--Fin Registro de préstamo-->
+
+        <!--Historial de préstamos-->
+        <section>
+            <h2>Historial de préstamos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Equipo</th>
+                        <th>Empleado</th>
+                        <th>Fecha Préstamo</th>
+                        <th>Fecha Devolución</th>
+                        <th>Estado</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="loan-list"></tbody>
+            </table>
+        </section>
+        <!--Fin Historial de préstamos-->
+
+        <section>
+            <h2>Inventario de Equipos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Serie</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="equipment-list"></tbody>
+            </table>
+        </section>
+
+    </main>
+    <script src="app.js"></script>
+</body>
+
+<footer class="footer">
+    <p>&copy; 2026 GearTrack &mdash; Desarrollado por <span id="autor">Paco Ruiz</span></p>
+    <p class="atribucion">
+        Icono creado por <a href="URL_QUE_TE_DIO_LA_PAGINA" target="_blank" rel="noopener noreferrer">Magnific</a>
+    </p>
+</footer>
+</html>
