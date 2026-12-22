@@ -13,7 +13,7 @@ app = FastAPI(title="GearTrack API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://pacodev77.github.io"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
