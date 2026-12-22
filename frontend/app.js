@@ -1,6 +1,6 @@
 /*Conectamos la API*/
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://geartrack-k91e.onrender.com";
 
 async function loadEquipment() {
     try {
