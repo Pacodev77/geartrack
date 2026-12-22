@@ -16,6 +16,7 @@
     </header>
 
     <main>
+        
         <!--Registro de equipos-->
         <section>
             <h2 class="registro">Registro de Equipos</h2>
@@ -51,18 +52,20 @@
         <!--Lista de Empleados-->
         <section>
             <h2>Lista de Empleados</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Nombre</th>
-                        <th>Correo</th>
-                        <th>Departamento</th>
-                        <th>Estado</th>
-                    </tr>
-                </thead>
-                <tbody id="employee-list"></tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Correo</th>
+                            <th>Departamento</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="employee-list"></tbody>
+                </table>
+            </div>
         </section>
         <!--Fin Lista de Empleados-->
 
@@ -87,37 +90,41 @@
         <!--Historial de préstamos-->
         <section>
             <h2>Historial de préstamos</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Equipo</th>
-                        <th>Empleado</th>
-                        <th>Fecha Préstamo</th>
-                        <th>Fecha Devolución</th>
-                        <th>Estado</th>
-                        <th>Acción</th>
-                    </tr>
-                </thead>
-                <tbody id="loan-list"></tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Equipo</th>
+                            <th>Empleado</th>
+                            <th>Fecha Préstamo</th>
+                            <th>Fecha Devolución</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="loan-list"></tbody>
+                </table>
+            </div>
         </section>
         <!--Fin Historial de préstamos-->
 
         <section>
             <h2>Inventario de Equipos</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Nombre</th>
-                        <th>Categoría</th>
-                        <th>Serie</th>
-                        <th>Estado</th>
-                    </tr>
-                </thead>
-                <tbody id="equipment-list"></tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Categoría</th>
+                            <th>Serie</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="equipment-list"></tbody>
+                </table>
+            </div>
         </section>
 
     </main>

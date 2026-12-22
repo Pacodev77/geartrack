@@ -179,3 +179,41 @@ th {
 #loan-list button:hover {
     background-color: #15803d;
 }
+
+/*Diseño adaptativo y responsivo*/
+/* Contenedor para que las tablas se deslicen en celular sin romper la pantalla */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; /* Deslizamiento suave en iPhone */
+}
+
+/* Asegura que los inputs no se salgan en pantallas angostas */
+* {
+    box-sizing: border-box;
+}
+
+/* Reglas exclusivas para celular (pantallas de 600px o menos) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 13px;
+        white-space: nowrap; /* Evita que los textos se aplasten en 4 renglones */
+    }
+}
